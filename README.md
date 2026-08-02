@@ -251,14 +251,6 @@ Published a research paper in
 
 ---
 
-<p align="center">
-
-<img src="https://komarev.com/ghpvc/?username=NITHISH626977&style=for-the-badge"/>
-
-</p>
-
-<p align="center">
-
 ### ⭐ Thanks for visiting my profile! ⭐
 
 If you like my work, don't forget to ⭐ my repositories.
