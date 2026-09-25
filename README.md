@@ -225,15 +225,7 @@ Published a research paper in
 </p>
 ---
 
-# 📈 Contribution Graph
 
-<p align="center">
-
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=NITHISH626977&theme=tokyo-night"/>
-
-</p>
-
----
 
 # 🐍 Contribution Snake
 
